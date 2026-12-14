@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F7F5F2">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp"
+        android:background="#6B1D2F">
+
+        <TextView
+            android:id="@+id/btnBackCart"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:gravity="center"
+            android:text="←"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Keranjang Paket Pernikahan"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvEmptyCart"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Keranjang masih kosong.\nPilih paket Katering, Venue, atau Fotografi terlebih dahulu!"
+                android:gravity="center"
+                android:textColor="#7A6A6E"
+                android:padding="32dp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/containerCartItems"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <!-- Form 1x Isi untuk Semua Paket -->
+            <LinearLayout
+                android:id="@+id/cardCheckoutForm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_input_rounded"
+                android:padding="16dp"
+                android:layout_marginTop="8dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Detail Acara (Berlaku untuk Semua Paket)"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#6B1D2F"
+                    android:layout_marginBottom="10dp" />
+
+                <EditText
+                    android:id="@+id/etCartTanggal"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:hint="Tanggal Acara (YYYY-MM-DD, cth: 2026-12-25)"
+                    android:background="@drawable/bg_pill_blush"
+                    android:paddingHorizontal="14dp"
+                    android:textSize="13sp"
+                    android:layout_marginBottom="10dp" />
+
+                <EditText
+                    android:id="@+id/etCartTamu"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:hint="Estimasi Jumlah Tamu (cth: 500)"
+                    android:inputType="number"
+                    android:background="@drawable/bg_pill_blush"
+                    android:paddingHorizontal="14dp"
+                    android:textSize="13sp"
+                    android:layout_marginBottom="10dp" />
+
+                <EditText
+                    android:id="@+id/etCartLokasi"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:hint="Lokasi / Gedung Acara"
+                    android:background="@drawable/bg_pill_blush"
+                    android:paddingHorizontal="14dp"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Bar Total & Checkout ala Shopee -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#FFFFFF"
+        android:padding="16dp"
+        android:gravity="center_vertical"
+        android:elevation="8dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Total Estimasi Biaya"
+                android:textSize="12sp"
+                android:textColor="#7A6A6E" />
+
+            <TextView
+                android:id="@+id/tvCartTotal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rp 0"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#6B1D2F" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnCheckoutAll"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Checkout Sekarang (0)"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:paddingHorizontal="20dp"
+            android:background="@drawable/bg_btn_maroon" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="maroon_primary">#6B1D2F</color>
+    <color name="maroon_dark">#4E1321</color>
+    <color name="gold_accent">#DAAF37</color>
+    <color name="champagne_soft">#E0C897</color>
+    <color name="blush_bg">#F7F2F3</color>
+    <color name="blush_card">#F0E6E8</color>
+    <color name="text_dark">#251B1E</color>
+    <color name="text_body">#2B1B1E</color>
+    <color name="text_muted">#666666</color>
+    <color name="white">#FFFFFF</color>
+</resources>

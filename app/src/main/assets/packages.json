@@ -1,0 +1,39 @@
+{
+  "status": "success",
+  "code": 200,
+  "data": [
+    {
+      "package_id": "PKG-001",
+      "vendor_name": "Maharani Wedding Organizer",
+      "package_name": "Royal Javanese Intimate",
+      "category": "All-in-One",
+      "location": "Yogyakarta",
+      "price": "Rp 75.000.000",
+      "rating": "4.9 (300 Pax)",
+      "description": "Nuansa cinta dalam kehangatan adat Jawa dengan sentuhan elegan untuk hari spesial Anda.",
+      "facilities": "• Dekorasi Pelaminan Adat Jawa 8m\n• Katering 300 Porsi (Buffet + Gubukan)\n• Rias & Busana Pengantin\n• Dokumentasi Foto & Video Cinematic"
+    },
+    {
+      "package_id": "PKG-002",
+      "vendor_name": "Lumina Decoration & Event",
+      "package_name": "Intimate Garden Wedding",
+      "category": "Dekorasi",
+      "location": "Bandung",
+      "price": "Rp 28.500.000",
+      "rating": "4.8 (200 Pax)",
+      "description": "Konsep pernikahan outdoor modern dengan rangkaian bunga segar dan pencahayaan hangat.",
+      "facilities": "• Dekorasi Pelaminan Rustic Bunga Segar\n• Entrance Gate & Lorong Taman\n• String Lights & Ambience Lighting"
+    },
+    {
+      "package_id": "PKG-003",
+      "vendor_name": "Araya Luxury Ballroom",
+      "package_name": "Elegant Ballroom Wedding",
+      "category": "All-in-One",
+      "location": "Jakarta",
+      "price": "Rp 65.000.000",
+      "rating": "4.9 (500 Pax)",
+      "description": "Kemewahan resepsi gedung dengan paket lengkap katering bintang lima dan tata panggung megah.",
+      "facilities": "• Sewa Gedung Ballroom 6 Jam\n• Katering 500 Porsi Internasional\n• Full Band Akustik & Sound System"
+    }
+  ]
+}
